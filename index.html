@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>J Royals Painting LLC | Houston, TX</title>
+
+  <!-- Primary SEO Meta Tags -->
+  <meta name="description" content="J Royals Painting LLC delivers high-quality interior and exterior painting, cabinet refinishing, accent walls, and sheetrock repairs in Houston, Texas and surrounding areas using Sherwin Williams products. Free estimates available." />
+  <meta name="keywords" content="Houston painting contractor, interior painting Houston, exterior painting Houston, cabinet painting Houston, sheetrock repair, Sherwin Williams, J Royals Painting LLC" />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="J Royals Painting LLC" />
+  <meta name="theme-color" content="#0b0b0c" />
+
+  <!-- Local Geo Meta Tags (Houston, TX) -->
+  <meta name="geo.region" content="US-TX" />
+  <meta name="geo.placename" content="Houston" />
+  <meta name="geo.position" content="29.7604;-95.3698" />
+  <meta name="ICBM" content="29.7604, -95.3698" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/jpeg" href="logo.jpeg" />
+  <link rel="apple-touch-icon" href="logo.jpeg" />
+
+  <!-- Open Graph / Social Sharing Meta Tags -->
+  <!-- Note: Once hosted, replace "logo.jpeg" with the full live HTTPS URL (e.g., https://yourdomain.com/logo.jpeg) for best compatibility across Facebook, iMessage, LinkedIn, and other platforms. -->
+  <meta property="og:title" content="J Royals Painting LLC | Quality You Can See, Results You Can Trust" />
+  <meta property="og:description" content="High-quality interior and exterior painting, cabinet refinishing, accent walls, and sheetrock repairs in Houston, Texas using Sherwin Williams products. Free estimates!" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="logo.jpeg" />
+  <meta property="og:image:alt" content="J Royals Painting LLC red and silver logo" />
+  <meta property="og:site_name" content="J Royals Painting LLC" />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- Twitter Card Meta Tags -->
+  <!-- Note: Replace "logo.jpeg" with the full live HTTPS URL once hosted. -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="J Royals Painting LLC | Houston, TX" />
+  <meta name="twitter:description" content="Quality you can see, results you can trust. Interior & exterior painting, cabinet refinishing, accent walls, and sheetrock repairs in Houston, TX. Free estimates!" />
+  <meta name="twitter:image" content="logo.jpeg" />
+
+  <!-- Schema.org JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HousePainter",
+    "name": "J Royals Painting LLC",
+    "slogan": "Quality you can see, results you can trust.",
+    "description": "High-quality residential and commercial painting service based in Houston, Texas offering interior and exterior painting, cabinet refinishing, accent walls, and sheetrock repairs using Sherwin Williams products.",
+    "image": "logo.jpeg",
+    "telephone": "+1-832-756-5505",
+    "email": "alexescalantee01@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Houston",
+      "addressRegion": "TX",
+      "addressCountry": "US"
+    },
+    "areaServed": [
+      { "@type": "City", "name": "Houston" },
+      { "@type": "City", "name": "Katy" },
+      { "@type": "City", "name": "Sugar Land" },
+      { "@type": "City", "name": "The Woodlands" },
+      { "@type": "City", "name": "Cypress" },
+      { "@type": "City", "name": "Pearland" },
+      { "@type": "City", "name": "Pasadena" }
+    ],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Painting & Repair Services",
+      "itemListElement": [
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Interior Painting" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Exterior Painting" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Cabinet Refinishing / Painting" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Accent Walls" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Sheetrock Repairs" } }
+      ]
+    }
+  }
+  </script>
+
+  <!-- Load Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Load Google Fonts: Inter & Cinzel for brushed-chrome display elegance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-slate-deep: #0b0b0c;
+      --bg-slate-main: #111113;
+      --bg-slate-card: #18181b;
+      --border-slate: #2c2c30;
+      --crimson: #b91c1c;
+      --crimson-bright: #dc2626;
+      --chrome-mid: #c0c7d0;
+      --chrome-light: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg-slate-deep);
+      color: var(--chrome-light);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .font-display {
+      font-family: 'Cinzel', Georgia, serif;
+    }
+
+    /* Brushed Chrome / Silver Gradient Text */
+    .chrome-text {
+      background: linear-gradient(180deg, #ffffff 0%, #e2e8f0 42%, #c0c7d0 72%, #f1f5f9 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    /* Logo Circular Chrome Frame */
+    .logo-ring {
+      border-radius: 9999px;
+      border: 2px solid rgba(192, 199, 208, 0.65);
+      box-shadow: 0 8px 24px -6px rgba(0, 0, 0, 0.75), 0 0 0 1px rgba(220, 38, 38, 0.5);
+      background-color: #0b0b0c;
+    }
+
+    /* Sticky Navbar Backdrop */
+    .site-nav {
+      transition: background-color 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+    }
+
+    .site-nav.nav-scrolled {
+      background-color: rgba(11, 11, 12, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(44, 44, 48, 0.85);
+      box-shadow: 0 10px 30px -12px rgba(0, 0, 0, 0.75);
+    }
+
+    /* Hero Parallax Section (Transform-based for smooth mobile & desktop support) */
+    .hero-section {
+      position: relative;
+      min-height: 100vh;
+      width: 100%;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--bg-slate-deep);
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: -14% 0;
+      width: 100%;
+      height: 128%;
+      background-image: url('herobg.jpeg'), url('herobg.jpg');
+      background-size: cover;
+      background-position: center center;
+      background-repeat: no-repeat;
+      transform: translate3d(0, 0, 0) scale(1.04);
+      will-change: transform;
+      z-index: 0;
+    }
+
+    /* Lighter dark overlay with darkened bottom gradient fade into #0b0b0c */
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 50% 42%, rgba(11, 11, 12, 0.24) 0%, rgba(11, 11, 12, 0.42) 85%),
+        linear-gradient(180deg, rgba(11, 11, 12, 0.36) 0%, rgba(11, 11, 12, 0.28) 52%, rgba(11, 11, 12, 0.72) 82%, #0b0b0c 100%);
+      z-index: 1;
+    }
+
+    /* Crimson Accent Divider Line */
+    .crimson-line {
+      height: 3px;
+      border-radius: 9999px;
+      background: linear-gradient(90deg, var(--crimson-bright) 0%, var(--crimson) 55%, rgba(192, 199, 208, 0.25) 100%);
+    }
+
+    /* Primary Crimson Button */
+    .btn-crimson {
+      background: linear-gradient(135deg, #e02424 0%, #c81e24 60%, #9b161b 100%);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      box-shadow: 0 12px 28px -8px rgba(200, 30, 36, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.32);
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease, filter 0.3s ease;
+    }
+
+    .btn-crimson:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 18px 34px -8px rgba(224, 36, 36, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.42);
+      filter: brightness(1.06);
+    }
+
+    /* Brushed Chrome / Silver Button */
+    .btn-chrome {
+      background: linear-gradient(135deg, rgba(226, 232, 240, 0.14) 0%, rgba(192, 199, 208, 0.08) 100%);
+      color: #e2e8f0;
+      border: 1px solid rgba(192, 199, 208, 0.48);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      box-shadow: 0 10px 24px -10px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+    }
+
+    .btn-chrome:hover {
+      transform: translateY(-2px);
+      background: rgba(226, 232, 240, 0.22);
+      border-color: #ffffff;
+      color: #ffffff;
+    }
+
+    /* Editorial Service Row */
+    .service-row {
+      border-top: 1px solid rgba(63, 76, 92, 0.85);
+      transition: border-color 0.35s ease, background-color 0.35s ease, padding-left 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .service-row:hover {
+      border-top-color: var(--crimson-bright);
+      background-color: rgba(200, 30, 36, 0.09);
+      padding-left: 1rem;
+    }
+
+    /* Infinite Showcase Marquee */
+    .marquee-wrapper {
+      width: 100%;
+      overflow: hidden;
+      position: relative;
+      mask-image: linear-gradient(90deg, transparent 0%, #000 5%, #000 95%, transparent 100%);
+      -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 5%, #000 95%, transparent 100%);
+    }
+
+    .marquee-track {
+      display: flex;
+      gap: 1.5rem;
+      width: max-content;
+      animation: marqueeScroll 34s linear infinite;
+      will-change: transform;
+    }
+
+    .marquee-wrapper:hover .marquee-track {
+      animation-play-state: paused;
+    }
+
+    @keyframes marqueeScroll {
+      0% {
+        transform: translate3d(0, 0, 0);
+      }
+      100% {
+        transform: translate3d(-50%, 0, 0);
+      }
+    }
+
+    .showcase-frame {
+      position: relative;
+      width: 300px;
+      height: 390px;
+      flex-shrink: 0;
+      border-radius: 16px;
+      overflow: hidden;
+      background-color: var(--bg-slate-card);
+      border: 1px solid var(--border-slate);
+      box-shadow: 0 22px 44px -18px rgba(0, 0, 0, 0.75);
+      cursor: zoom-in;
+      transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.35s ease;
+    }
+
+    @media (min-width: 640px) {
+      .showcase-frame {
+        width: 340px;
+        height: 440px;
+      }
+    }
+
+    .showcase-frame:hover {
+      transform: translateY(-6px) scale(1.015);
+      border-color: var(--crimson-bright);
+    }
+
+    .showcase-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      opacity: 1;
+      transition: transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .showcase-frame:hover img {
+      transform: scale(1.045);
+    }
+
+    /* Full-Screen Showcase Lightbox Modal */
+    .lightbox-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+      background-color: rgba(5, 5, 6, 0.94);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      opacity: 0;
+      transition: opacity 0.28s ease;
+    }
+
+    .lightbox-modal.is-open {
+      display: flex;
+      opacity: 1;
+    }
+
+    .lightbox-img {
+      max-width: 92vw;
+      max-height: 85vh;
+      object-fit: contain;
+      border-radius: 14px;
+      border: 1px solid rgba(192, 199, 208, 0.35);
+      box-shadow: 0 28px 70px -15px rgba(0, 0, 0, 0.9);
+      user-select: none;
+    }
+
+    .lightbox-btn {
+      position: absolute;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 9999px;
+      border: 1px solid rgba(192, 199, 208, 0.35);
+      background-color: rgba(24, 24, 27, 0.85);
+      color: #f1f5f9;
+      transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+      cursor: pointer;
+    }
+
+    .lightbox-btn:hover {
+      background-color: rgba(220, 38, 38, 0.85);
+      border-color: rgba(255, 255, 255, 0.5);
+      transform: scale(1.06);
+    }
+
+    /* Map Styling */
+    .map-frame {
+      filter: grayscale(0.2) contrast(1.04) brightness(0.95);
+    }
+
+    /* Smooth Slide-In / Slide-Out Scroll Animations */
+    /* Elements stay visible by default if JS fails; JS opts them in smoothly */
+    .js-reveal .reveal-left {
+      opacity: 0;
+      transform: translate3d(-44px, 0, 0);
+      transition: opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1), transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: opacity, transform;
+    }
+
+    .js-reveal .reveal-right {
+      opacity: 0;
+      transform: translate3d(44px, 0, 0);
+      transition: opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1), transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: opacity, transform;
+    }
+
+    .js-reveal .reveal-up {
+      opacity: 0;
+      transform: translate3d(0, 36px, 0);
+      transition: opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1), transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: opacity, transform;
+    }
+
+    .js-reveal .reveal-left.is-visible,
+    .js-reveal .reveal-right.is-visible,
+    .js-reveal .reveal-up.is-visible {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+    }
+
+    /* Respect reduced motion preferences */
+    @media (prefers-reduced-motion: reduce) {
+      .marquee-track {
+        animation: none;
+      }
+      .js-reveal .reveal-left,
+      .js-reveal .reveal-right,
+      .js-reveal .reveal-up {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+    }
+  </style>
+</head>
+<body class="bg-[#0b0b0c] text-[#e2e8f0] antialiased selection:bg-[#b91c1c] selection:text-white">
+
+  <!-- Sticky Navigation Header -->
+  <header id="navbar" class="site-nav fixed top-0 left-0 right-0 z-50 px-5 sm:px-8 md:px-12 py-4">
+    <div class="max-w-7xl mx-auto flex items-center justify-between gap-4">
+      <a href="#top" class="flex items-center gap-3 group">
+        <img
+          src="logo.jpeg"
+          alt="J Royals Painting LLC Logo"
+          class="w-11 h-11 sm:w-12 sm:h-12 object-cover logo-ring transition-transform duration-300 group-hover:scale-105"
+          onerror="this.onerror=null; this.src='https://placehold.co/96x96/18181b/e2e8f0?text=JR';"
+        />
+        <span class="font-display text-sm sm:text-base font-bold tracking-[0.12em] chrome-text uppercase whitespace-nowrap">
+          J Royals Painting LLC
+        </span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex items-center gap-9" aria-label="Main navigation">
+        <a href="#services" class="text-xs uppercase tracking-[0.2em] text-[#c0c7d0] hover:text-white transition-colors duration-300">Services</a>
+        <a href="#showcase" class="text-xs uppercase tracking-[0.2em] text-[#c0c7d0] hover:text-white transition-colors duration-300">Showcase</a>
+        <a href="#service-area" class="text-xs uppercase tracking-[0.2em] text-[#c0c7d0] hover:text-white transition-colors duration-300">Service Area</a>
+        <a href="#contact" class="text-xs uppercase tracking-[0.2em] text-[#c0c7d0] hover:text-white transition-colors duration-300">Contact</a>
+      </nav>
+
+      <!-- Mobile Menu Toggle -->
+      <button
+        id="mobileMenuBtn"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        class="md:hidden inline-flex items-center justify-center p-2.5 rounded-xl border border-[#2c2c30] bg-[#111113]/90 text-[#e2e8f0] hover:text-white focus:outline-none focus:ring-2 focus:ring-[#dc2626]"
+      >
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div id="mobileMenu" class="hidden md:hidden mt-3 rounded-2xl bg-[#111113]/95 border border-[#2c2c30] backdrop-blur-md p-4 shadow-2xl">
+      <nav class="flex flex-col gap-3" aria-label="Mobile navigation">
+        <a href="#services" class="mobile-nav-link px-3 py-2.5 rounded-xl text-sm uppercase tracking-[0.16em] text-[#e2e8f0] hover:bg-[#18181b] transition-colors">Services</a>
+        <a href="#showcase" class="mobile-nav-link px-3 py-2.5 rounded-xl text-sm uppercase tracking-[0.16em] text-[#e2e8f0] hover:bg-[#18181b] transition-colors">Showcase</a>
+        <a href="#service-area" class="mobile-nav-link px-3 py-2.5 rounded-xl text-sm uppercase tracking-[0.16em] text-[#e2e8f0] hover:bg-[#18181b] transition-colors">Service Area</a>
+        <a href="#contact" class="mobile-nav-link px-3 py-2.5 rounded-xl text-sm uppercase tracking-[0.16em] text-[#e2e8f0] hover:bg-[#18181b] transition-colors">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- 1. Hero Section (Parallax Background + Lighter Slate Overlay) -->
+    <section class="hero-section">
+      <div id="heroBg" class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="relative z-10 max-w-5xl mx-auto px-6 pt-20 pb-12 text-center flex flex-col items-center">
+        <img
+          src="logo.jpeg"
+          alt="J Royals Painting LLC Logo"
+          class="w-24 h-24 sm:w-28 sm:h-28 md:w-32 md:h-32 object-cover logo-ring mb-7"
+          onerror="this.style.display='none';"
+        />
+
+        <h1 class="font-display text-4xl sm:text-6xl md:text-7xl font-extrabold tracking-[0.06em] leading-[1.08] chrome-text drop-shadow-[0_6px_24px_rgba(0,0,0,0.65)]">
+          J Royals Painting LLC
+        </h1>
+
+        <div class="crimson-line w-32 sm:w-40 my-7"></div>
+
+        <p class="text-lg sm:text-xl md:text-2xl text-[#e2e8f0] font-light tracking-[0.04em] max-w-2xl drop-shadow-[0_3px_12px_rgba(0,0,0,0.65)]">
+          Quality you can see, results you can trust.
+        </p>
+
+        <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4 w-full sm:w-auto">
+          <a href="#contact" class="btn-crimson w-full sm:w-auto inline-flex items-center justify-center rounded-full px-9 py-4 text-sm sm:text-base font-semibold uppercase tracking-[0.14em]">
+            Free Estimates
+          </a>
+          <a href="#showcase" class="btn-chrome w-full sm:w-auto inline-flex items-center justify-center rounded-full px-9 py-4 text-sm sm:text-base font-medium uppercase tracking-[0.14em]">
+            View Our Work
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Services Section (Editorial Asymmetric Grid) -->
+    <section id="services" class="relative py-24 md:py-36 px-6 md:px-12 bg-[#111113] overflow-hidden">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-14 lg:gap-20 items-start">
+
+        <!-- Left Column: Title & Materials Statement -->
+        <div class="lg:col-span-5 reveal-left">
+          <h2 class="font-display text-4xl sm:text-5xl md:text-6xl font-bold tracking-[0.04em] chrome-text leading-tight">
+            Services
+          </h2>
+          <div class="crimson-line w-28 my-7"></div>
+          <p class="text-[#e2e8f0] text-base sm:text-lg leading-relaxed font-light mb-6">
+            We deliver precision craftsmanship across residential and commercial properties throughout Houston, Texas and surrounding areas. Every surface is carefully prepared and finished to last.
+          </p>
+          <div class="rounded-2xl bg-[#18181b] border border-[#2c2c30] p-6 sm:p-7 shadow-xl">
+            <p class="text-[#e2e8f0] text-base sm:text-lg leading-relaxed font-medium">
+              We proudly use <span class="text-white font-semibold underline decoration-[#dc2626] decoration-2 underline-offset-4">Sherwin Williams</span> products for rich color depth, smooth application, and lasting durability.
+            </p>
+            <p class="text-[#c0c7d0] text-sm sm:text-base mt-4">
+              Free Estimates available for every project.
+            </p>
+          </div>
+        </div>
+
+        <!-- Right Column: Editorial Service List -->
+        <div class="lg:col-span-7 reveal-right">
+          <div class="service-row py-7 sm:py-9 flex items-baseline justify-between gap-6">
+            <h3 class="font-display text-2xl sm:text-3xl md:text-4xl font-semibold chrome-text tracking-wide">
+              Interior Painting
+            </h3>
+            <span class="font-display text-lg sm:text-xl text-[#e02424]">01</span>
+          </div>
+
+          <div class="service-row py-7 sm:py-9 flex items-baseline justify-between gap-6">
+            <h3 class="font-display text-2xl sm:text-3xl md:text-4xl font-semibold chrome-text tracking-wide">
+              Exterior Painting
+            </h3>
+            <span class="font-display text-lg sm:text-xl text-[#e02424]">02</span>
+          </div>
+
+          <div class="service-row py-7 sm:py-9 flex items-baseline justify-between gap-6">
+            <h3 class="font-display text-2xl sm:text-3xl md:text-4xl font-semibold chrome-text tracking-wide">
+              Cabinet Refinishing / Painting
+            </h3>
+            <span class="font-display text-lg sm:text-xl text-[#e02424]">03</span>
+          </div>
+
+          <div class="service-row py-7 sm:py-9 flex items-baseline justify-between gap-6">
+            <h3 class="font-display text-2xl sm:text-3xl md:text-4xl font-semibold chrome-text tracking-wide">
+              Accent Walls
+            </h3>
+            <span class="font-display text-lg sm:text-xl text-[#e02424]">04</span>
+          </div>
+
+          <div class="service-row py-7 sm:py-9 flex items-baseline justify-between gap-6">
+            <h3 class="font-display text-2xl sm:text-3xl md:text-4xl font-semibold chrome-text tracking-wide">
+              Sheetrock Repairs
+            </h3>
+            <span class="font-display text-lg sm:text-xl text-[#e02424]">05</span>
+          </div>
+
+          <div class="service-row border-b border-[#3f4c5c] py-7 sm:py-9 flex items-baseline justify-between gap-6">
+            <h3 class="font-display text-2xl sm:text-3xl md:text-4xl font-semibold chrome-text tracking-wide">
+              And More
+            </h3>
+            <span class="font-display text-lg sm:text-xl text-[#e02424]">06</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 3. Showcase Section (Seamless Endless Horizontal Scroll) -->
+    <section id="showcase" class="relative py-24 md:py-32 bg-[#0b0b0c] overflow-hidden">
+      <div class="max-w-7xl mx-auto px-6 md:px-12 mb-14 reveal-up">
+        <h2 class="font-display text-4xl sm:text-5xl md:text-6xl font-bold tracking-[0.04em] chrome-text">
+          Showcase
+        </h2>
+        <div class="crimson-line w-28 mt-6"></div>
+      </div>
+
+      <div class="marquee-wrapper reveal-up" aria-label="Project showcase gallery">
+        <div class="marquee-track">
+          <!-- Set 1 -->
+          <div class="showcase-frame" role="button" tabindex="0" data-index="0" aria-label="View Project 1 larger">
+            <img src="s1.jpeg" alt="J Royals Painting LLC Project 1" onerror="this.onerror=null; this.src='https://placehold.co/680x880/18181b/e2e8f0?text=Project+1';" />
+          </div>
+          <div class="showcase-frame" role="button" tabindex="0" data-index="1" aria-label="View Project 2 larger">
+            <img src="s2.jpeg" alt="J Royals Painting LLC Project 2" onerror="this.onerror=null; this.src='https://placehold.co/680x880/18181b/e2e8f0?text=Project+2';" />
+          </div>
+          <div class="showcase-frame" role="button" tabindex="0" data-index="2" aria-label="View Project 3 larger">
+            <img src="s3.jpeg" alt="J Royals Painting LLC Project 3" onerror="this.onerror=null; this.src='https://placehold.co/680x880/18181b/e2e8f0?text=Project+3';" />
+          </div>
+          <div class="showcase-frame" role="button" tabindex="0" data-index="3" aria-label="View Project 4 larger">
+            <img src="s4.jpeg" alt="J Royals Painting LLC Project 4" onerror="this.onerror=null; this.src='https://placehold.co/680x880/18181b/e2e8f0?text=Project+4';" />
+          </div>
+          <div class="showcase-frame" role="button" tabindex="0" data-index="4" aria-label="View Project 5 larger">
+            <img src="s5.jpeg" alt="J Royals Painting LLC Project 5" onerror="this.onerror=null; this.src='https://placehold.co/680x880/18181b/e2e8f0?text=Project+5';" />
+          </div>
+
+          <!-- Set 2 (Exact duplicate for seamless infinite loop) -->
+          <div class="showcase-frame" role="button" tabindex="-1" data-index="0" aria-hidden="true">
+            <img src="s1.jpeg" alt="" onerror="this.onerror=null; this.src='https://placehold.co/680x880/18181b/e2e8f0?text=Project+1';" />
+          </div>
+          <div class="showcase-frame" role="button" tabindex="-1" data-index="1" aria-hidden="true">
+            <img src="s2.jpeg" alt="" onerror="this.onerror=null; this.src='https://placehold.co/680x880/18181b/e2e8f0?text=Project+2';" />
+          </div>
+          <div class="showcase-frame" role="button" tabindex="-1" data-index="2" aria-hidden="true">
+            <img src="s3.jpeg" alt="" onerror="this.onerror=null; this.src='https://placehold.co/680x880/18181b/e2e8f0?text=Project+3';" />
+          </div>
+          <div class="showcase-frame" role="button" tabindex="-1" data-index="3" aria-hidden="true">
+            <img src="s4.jpeg" alt="" onerror="this.onerror=null; this.src='https://placehold.co/680x880/18181b/e2e8f0?text=Project+4';" />
+          </div>
+          <div class="showcase-frame" role="button" tabindex="-1" data-index="4" aria-hidden="true">
+            <img src="s5.jpeg" alt="" onerror="this.onerror=null; this.src='https://placehold.co/680x880/18181b/e2e8f0?text=Project+5';" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Service Area Section (with Google Maps Embed) -->
+    <section id="service-area" class="relative py-24 md:py-32 px-6 md:px-12 bg-[#111113] overflow-hidden">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+        <div class="lg:col-span-5 reveal-left">
+          <h2 class="font-display text-4xl sm:text-5xl font-bold tracking-[0.04em] chrome-text leading-tight">
+            Service Area
+          </h2>
+          <div class="crimson-line w-28 my-7"></div>
+          <p class="text-[#e2e8f0] text-base sm:text-lg leading-relaxed font-light">
+            Proudly serving Houston, Texas and surrounding areas including Katy, Sugar Land, The Woodlands, Cypress, Pearland, and Pasadena.
+          </p>
+        </div>
+
+        <div class="lg:col-span-7 reveal-right">
+          <div class="rounded-2xl overflow-hidden border border-[#2c2c30] bg-[#18181b] shadow-2xl">
+            <iframe
+              class="map-frame w-full h-[340px] sm:h-[400px] border-0 block"
+              loading="lazy"
+              allowfullscreen
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Houston, Texas Service Area Map"
+              src="https://maps.google.com/maps?q=Houston,+TX&t=&z=10&ie=UTF8&iwloc=&output=embed">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Contact Section -->
+    <section id="contact" class="relative py-24 md:py-36 px-6 md:px-12 overflow-hidden" style="background: radial-gradient(circle at 50% 0%, rgba(185, 28, 28, 0.24) 0%, #0b0b0c 68%);">
+      <div class="max-w-4xl mx-auto text-center reveal-up">
+        <h2 class="font-display text-4xl sm:text-5xl md:text-6xl font-bold tracking-[0.05em] chrome-text">
+          Contact
+        </h2>
+        <div class="crimson-line w-28 mx-auto my-7"></div>
+        <p class="text-[#e2e8f0] text-lg sm:text-xl font-light mb-10 max-w-xl mx-auto">
+          Reach out today for your free estimate.
+        </p>
+
+        <div class="flex flex-col sm:flex-row flex-wrap items-center justify-center gap-4">
+          <a href="tel:832-756-5505" class="btn-crimson w-full sm:w-auto inline-flex items-center justify-center gap-3 rounded-full px-8 py-4 text-sm sm:text-base font-semibold tracking-[0.08em]">
+            <span>Call 832-756-5505</span>
+          </a>
+
+          <a href="sms:832-756-5505" class="btn-chrome w-full sm:w-auto inline-flex items-center justify-center gap-3 rounded-full px-8 py-4 text-sm sm:text-base font-medium tracking-[0.08em]">
+            <span>Text 832-756-5505</span>
+          </a>
+
+          <a href="mailto:alexescalantee01@gmail.com" class="btn-chrome w-full sm:w-auto inline-flex items-center justify-center gap-3 rounded-full px-8 py-4 text-sm sm:text-base font-medium tracking-[0.06em]">
+            <span>alexescalantee01@gmail.com</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Interactive Lightbox Modal -->
+  <div id="lightboxModal" class="lightbox-modal" role="dialog" aria-modal="true" aria-label="Image preview">
+    <button
+      id="lightboxClose"
+      type="button"
+      class="lightbox-btn top-5 right-5 w-11 h-11 text-2xl leading-none"
+      aria-label="Close lightbox"
+    >&times;</button>
+
+    <button
+      id="lightboxPrev"
+      type="button"
+      class="lightbox-btn left-4 sm:left-8 top-1/2 -translate-y-1/2 w-11 h-11 sm:w-12 sm:h-12 text-xl"
+      aria-label="Previous image"
+    >&#10094;</button>
+
+    <img id="lightboxImage" class="lightbox-img" src="" alt="Expanded showcase project" />
+
+    <button
+      id="lightboxNext"
+      type="button"
+      class="lightbox-btn right-4 sm:right-8 top-1/2 -translate-y-1/2 w-11 h-11 sm:w-12 sm:h-12 text-xl"
+      aria-label="Next image"
+    >&#10095;</button>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-[#080809] border-t border-[#2c2c30] py-12 px-6 md:px-12">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="flex items-center gap-4">
+        <img
+          src="logo.jpeg"
+          alt="J Royals Painting LLC"
+          class="w-10 h-10 object-cover logo-ring"
+          onerror="this.onerror=null; this.src='https://placehold.co/80x80/18181b/e2e8f0?text=JR';"
+        />
+        <span class="font-display text-sm tracking-[0.14em] chrome-text uppercase">
+          J Royals Painting LLC
+        </span>
+      </div>
+
+      <p class="text-xs sm:text-sm text-[#c0c7d0] tracking-[0.06em] text-center">
+        832-756-5505 &middot; alexescalantee01@gmail.com
+      </p>
+
+      <div class="flex flex-col sm:flex-row items-center gap-3 sm:gap-5 text-xs sm:text-sm text-[#c0c7d0] tracking-[0.06em]">
+        <span>&copy; <span id="year">2026</span> J Royals Painting LLC</span>
+        <a href="https://bradshawworks.com" target="_blank" rel="noopener noreferrer" class="text-[#e2e8f0] hover:text-white transition-colors underline decoration-[#dc2626] underline-offset-4">
+          Site by Bradshawworks.com
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Scripts -->
+  <script>
+    (function () {
+      // Update copyright year automatically
+      var yearEl = document.getElementById('year');
+      if (yearEl) {
+        yearEl.textContent = new Date().getFullYear();
+      }
+
+      // Sticky Navbar Scrolled State
+      var navbar = document.getElementById('navbar');
+      function updateNavbar() {
+        if (!navbar) return;
+        if (window.scrollY > 40) {
+          navbar.classList.add('nav-scrolled');
+        } else {
+          navbar.classList.remove('nav-scrolled');
+        }
+      }
+
+      // Mobile Navigation Toggle
+      var mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      var mobileMenu = document.getElementById('mobileMenu');
+      if (mobileMenuBtn && mobileMenu) {
+        mobileMenuBtn.addEventListener('click', function () {
+          var isHidden = mobileMenu.classList.toggle('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+        });
+
+        var mobileLinks = mobileMenu.querySelectorAll('.mobile-nav-link');
+        for (var i = 0; i < mobileLinks.length; i++) {
+          mobileLinks[i].addEventListener('click', function () {
+            mobileMenu.classList.add('hidden');
+            mobileMenuBtn.setAttribute('aria-expanded', 'false');
+          });
+        }
+      }
+
+      // Smooth Transform-Based Hero Parallax (works cleanly on mobile & desktop)
+      var heroBg = document.getElementById('heroBg');
+      var ticking = false;
+      function updateParallax() {
+        if (!heroBg) return;
+        var scrollY = window.scrollY || window.pageYOffset || 0;
+        var maxOffset = window.innerHeight * 1.25;
+        if (scrollY <= maxOffset) {
+          var translateY = scrollY * 0.28;
+          heroBg.style.transform = 'translate3d(0, ' + translateY.toFixed(1) + 'px, 0) scale(1.04)';
+        }
+      }
+
+      function onScroll() {
+        updateNavbar();
+        if (!ticking) {
+          window.requestAnimationFrame(function () {
+            updateParallax();
+            ticking = false;
+          });
+          ticking = true;
+        }
+      }
+
+      window.addEventListener('scroll', onScroll, { passive: true });
+      updateNavbar();
+      updateParallax();
+
+      // Safe IntersectionObserver for slow slide-in and slide-out scroll animations
+      var revealTargets = document.querySelectorAll('.reveal-left, .reveal-right, .reveal-up');
+      if ('IntersectionObserver' in window && revealTargets.length > 0) {
+        document.documentElement.classList.add('js-reveal');
+
+        var observer = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+              } else {
+                entry.target.classList.remove('is-visible');
+              }
+            });
+          },
+          {
+            threshold: 0.08,
+            rootMargin: '0px 0px -40px 0px'
+          }
+        );
+
+        revealTargets.forEach(function (el) {
+          observer.observe(el);
+        });
+
+        // Safety fallback: make sure any element already inside the viewport is visible immediately
+        window.requestAnimationFrame(function () {
+          var vh = window.innerHeight || document.documentElement.clientHeight;
+          revealTargets.forEach(function (el) {
+            var rect = el.getBoundingClientRect();
+            if (rect.top < vh && rect.bottom > 0) {
+              el.classList.add('is-visible');
+            }
+          });
+        });
+      }
+
+      // Interactive Showcase Lightbox
+      var lightboxModal = document.getElementById('lightboxModal');
+      var lightboxImage = document.getElementById('lightboxImage');
+      var lightboxClose = document.getElementById('lightboxClose');
+      var lightboxPrev = document.getElementById('lightboxPrev');
+      var lightboxNext = document.getElementById('lightboxNext');
+      var showcaseFrames = document.querySelectorAll('.showcase-frame');
+
+      var gallerySources = [
+        { src: 's1.jpeg', fallback: 'https://placehold.co/1200x1500/18181b/e2e8f0?text=Project+1', alt: 'J Royals Painting LLC Project 1' },
+        { src: 's2.jpeg', fallback: 'https://placehold.co/1200x1500/18181b/e2e8f0?text=Project+2', alt: 'J Royals Painting LLC Project 2' },
+        { src: 's3.jpeg', fallback: 'https://placehold.co/1200x1500/18181b/e2e8f0?text=Project+3', alt: 'J Royals Painting LLC Project 3' },
+        { src: 's4.jpeg', fallback: 'https://placehold.co/1200x1500/18181b/e2e8f0?text=Project+4', alt: 'J Royals Painting LLC Project 4' },
+        { src: 's5.jpeg', fallback: 'https://placehold.co/1200x1500/18181b/e2e8f0?text=Project+5', alt: 'J Royals Painting LLC Project 5' }
+      ];
+      var currentIndex = 0;
+
+      function showLightboxImage(index) {
+        if (!lightboxImage) return;
+        currentIndex = (index + gallerySources.length) % gallerySources.length;
+        var item = gallerySources[currentIndex];
+        lightboxImage.onerror = function () {
+          lightboxImage.onerror = null;
+          lightboxImage.src = item.fallback;
+        };
+        lightboxImage.src = item.src;
+        lightboxImage.alt = item.alt;
+      }
+
+      function openLightbox(index) {
+        if (!lightboxModal) return;
+        showLightboxImage(index);
+        lightboxModal.classList.add('is-open');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeLightbox() {
+        if (!lightboxModal) return;
+        lightboxModal.classList.remove('is-open');
+        document.body.style.overflow = '';
+      }
+
+      showcaseFrames.forEach(function (frame) {
+        frame.addEventListener('click', function () {
+          var idx = parseInt(frame.getAttribute('data-index') || '0', 10);
+          openLightbox(idx);
+        });
+        frame.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            var idx = parseInt(frame.getAttribute('data-index') || '0', 10);
+            openLightbox(idx);
+          }
+        });
+      });
+
+      if (lightboxClose) {
+        lightboxClose.addEventListener('click', closeLightbox);
+      }
+      if (lightboxPrev) {
+        lightboxPrev.addEventListener('click', function (e) {
+          e.stopPropagation();
+          showLightboxImage(currentIndex - 1);
+        });
+      }
+      if (lightboxNext) {
+        lightboxNext.addEventListener('click', function (e) {
+          e.stopPropagation();
+          showLightboxImage(currentIndex + 1);
+        });
+      }
+      if (lightboxModal) {
+        lightboxModal.addEventListener('click', function (e) {
+          if (e.target === lightboxModal) {
+            closeLightbox();
+          }
+        });
+      }
+      document.addEventListener('keydown', function (e) {
+        if (!lightboxModal || !lightboxModal.classList.contains('is-open')) return;
+        if (e.key === 'Escape') {
+          closeLightbox();
+        } else if (e.key === 'ArrowLeft') {
+          showLightboxImage(currentIndex - 1);
+        } else if (e.key === 'ArrowRight') {
+          showLightboxImage(currentIndex + 1);
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
